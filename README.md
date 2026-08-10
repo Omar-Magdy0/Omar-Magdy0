@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Omar 👋
 
-<!--
-**Omar-Magdy0/Omar-Magdy0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineer | Embedded Systems & Power Electronics**
 
-Here are some ideas to get you started:
+I build things across the boundary between **hardware and software** — from power electronics and PCBs to embedded firmware, motor control, and communication systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I work with
+
+* **Embedded:** STM32, RISC-V, C/C++, Python
+* **Power electronics:** Inverters, MOSFETs, gate drivers, DC buses, SMPS
+* **Motor control:** BLDC/PMSM, PWM, ADC sampling, Hall & encoder feedback
+* **Hardware:** KiCad, multilayer PCBs, high-voltage/high-current design
+* **Communication:** CAN, RS-485/422, USB, SPI, UART, BISS-C
+* **Simulation & tools:** LTspice, FreeCAD, Linux
+
+### ⚡ What I'm building
+
+My main projects revolve around **motor drives, embedded control, power electronics, and instrumentation**.
+
+I enjoy going all the way down the stack — from **semiconductor behavior and PCB parasitics to firmware, control algorithms, and system architecture**.
+
+> **Hardware × Firmware × Control**
+>
+> Building systems from first principles.
